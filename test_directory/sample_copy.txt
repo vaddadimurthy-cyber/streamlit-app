@@ -1,0 +1,8 @@
+Hello! I'm GitHub Copilot. I'm here to help you write code.
+
+Since you're in an empty text file, what would you like to create? For example, I can help you with:
+
+- Python scripts
+- Configuration files
+- Documentation
+- Or other code/text content

@@ -1,0 +1,11 @@
+Hello, World!
+This is a new line.
+
+ Appended line in sample fileAppended line in sample file
+Appended line in sample file
+Appended line in sample fileFirst line
+Second line
+Third line
+First line
+Second line
+Third line
